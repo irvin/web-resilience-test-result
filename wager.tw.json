@@ -53,21 +53,9 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
+        "country": "tw",
         "cf-ray": "a1e549659bbf93ae-TPE",
-        "detection_method": "header",
-        "pop": "TPE",
-        "is_local": true,
-        "header_source": "cf-ray",
-        "country": "tw"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "domestic/cloud",
-        "previous_cloud_provider": {
-          "country": "tw",
-          "cf-ray": "a1e549659bbf93ae-TPE",
-          "detection_method": "header"
-        }
+        "detection_method": "header"
       }
     },
     {
@@ -85,21 +73,9 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
+        "country": "tw",
         "cf-ray": "a1e549698b856e87-TPE",
-        "detection_method": "header",
-        "pop": "TPE",
-        "is_local": true,
-        "header_source": "cf-ray",
-        "country": "tw"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "domestic/cloud",
-        "previous_cloud_provider": {
-          "country": "tw",
-          "cf-ray": "a1e549698b856e87-TPE",
-          "detection_method": "header"
-        }
+        "detection_method": "header"
       }
     },
     {
@@ -119,40 +95,28 @@
       "cloud_provider": {
         "x-served-by": "cache-fra-eddf8230034-FRA, cache-sin-wsat1880089-SIN",
         "detection_method": "header",
-        "pop": "SIN",
-        "is_local": false,
-        "header_source": "x-served-by"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "domestic/cloud",
-        "previous_cloud_provider": {
-          "x-served-by": "cache-fra-eddf8230034-FRA, cache-sin-wsat1880089-SIN",
-          "country": "tw",
-          "detection_method": "laces",
-          "laces": {
-            "source": "laces api (cached)",
-            "queried_ip": "104.17.208.5",
-            "prefix": "104.17.208.0/24",
-            "anycast": true,
-            "confidence": "confident",
-            "partial": false,
-            "asns": [
-              13335
-            ],
-            "date": "2026-07-17",
-            "has_tw": true,
-            "has_taipei": true,
-            "site_count": 76,
-            "location_count": 76,
-            "tw_locations": [
-              {
-                "city": "Taipei",
-                "country": "TW",
-                "id": "TAI"
-              }
-            ]
-          }
+        "laces": {
+          "source": "laces api (cached)",
+          "queried_ip": "104.17.208.5",
+          "prefix": "104.17.208.0/24",
+          "anycast": true,
+          "confidence": "confident",
+          "partial": false,
+          "asns": [
+            13335
+          ],
+          "date": "2026-07-17",
+          "has_tw": true,
+          "has_taipei": true,
+          "site_count": 76,
+          "location_count": 76,
+          "tw_locations": [
+            {
+              "city": "Taipei",
+              "country": "TW",
+              "id": "TAI"
+            }
+          ]
         }
       }
     }

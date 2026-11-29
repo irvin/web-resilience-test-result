@@ -55,31 +55,20 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-amz-cf-pop": "HKG54-P1",
+        "rtt": 186.612,
         "detection_method": "header",
-        "pop": "HKG",
-        "is_local": false,
-        "header_source": "x-amz-cf-pop"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "foreign/cloud",
-        "previous_cloud_provider": {
-          "x-amz-cf-pop": "HKG54-P1",
-          "rtt": 186.612,
-          "detection_method": "rtt",
-          "laces": {
-            "source": "laces api (direct)",
-            "queried_ip": "13.226.69.64",
-            "prefix": "13.226.69.0/24",
-            "anycast": false,
-            "confidence": "not_detected",
-            "asns": [],
-            "date": "2026-07-17",
-            "has_tw": false,
-            "has_taipei": false,
-            "site_count": 0,
-            "location_count": 0
-          }
+        "laces": {
+          "source": "laces api (direct)",
+          "queried_ip": "13.226.69.64",
+          "prefix": "13.226.69.0/24",
+          "anycast": false,
+          "confidence": "not_detected",
+          "asns": [],
+          "date": "2026-07-17",
+          "has_tw": false,
+          "has_taipei": false,
+          "site_count": 0,
+          "location_count": 0
         }
       }
     },
@@ -147,34 +136,23 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-served-by": "cache-sjc1000101-SJC, cache-nrt-rjaa8190032-NRT",
+        "rtt": 66.063,
         "detection_method": "header",
-        "pop": "NRT",
-        "is_local": false,
-        "header_source": "x-served-by"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "foreign/cloud",
-        "previous_cloud_provider": {
-          "x-served-by": "cache-sjc1000101-SJC, cache-nrt-rjaa8190032-NRT",
-          "rtt": 66.063,
-          "detection_method": "rtt",
-          "laces": {
-            "source": "laces api (cached)",
-            "queried_ip": "146.75.45.91",
-            "prefix": "146.75.45.0/24",
-            "anycast": true,
-            "confidence": "confident",
-            "partial": false,
-            "asns": [
-              54113
-            ],
-            "date": "2026-07-17",
-            "has_tw": false,
-            "has_taipei": false,
-            "site_count": 2,
-            "location_count": 2
-          }
+        "laces": {
+          "source": "laces api (cached)",
+          "queried_ip": "146.75.45.91",
+          "prefix": "146.75.45.0/24",
+          "anycast": true,
+          "confidence": "confident",
+          "partial": false,
+          "asns": [
+            54113
+          ],
+          "date": "2026-07-17",
+          "has_tw": false,
+          "has_taipei": false,
+          "site_count": 2,
+          "location_count": 2
         }
       }
     },

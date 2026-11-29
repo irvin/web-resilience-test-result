@@ -53,21 +53,9 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
+        "country": "tw",
         "cf-ray": "a1e479191aeea9af-TPE",
-        "detection_method": "header",
-        "pop": "TPE",
-        "is_local": true,
-        "header_source": "cf-ray",
-        "country": "tw"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "domestic/cloud",
-        "previous_cloud_provider": {
-          "country": "tw",
-          "cf-ray": "a1e479191aeea9af-TPE",
-          "detection_method": "header"
-        }
+        "detection_method": "header"
       }
     },
     {
@@ -87,40 +75,28 @@
       "cloud_provider": {
         "cf-ray": "a1e4791c9c7f8a62-NRT",
         "detection_method": "header",
-        "pop": "NRT",
-        "is_local": false,
-        "header_source": "cf-ray"
-      },
-      "location_correction": {
-        "rule": "response-header-terminal-v1",
-        "previous_category": "domestic/cloud",
-        "previous_cloud_provider": {
-          "cf-ray": "a1e4791c9c7f8a62-NRT",
-          "country": "tw",
-          "detection_method": "laces",
-          "laces": {
-            "source": "laces api (direct)",
-            "queried_ip": "172.65.90.14",
-            "prefix": "172.65.90.0/24",
-            "anycast": true,
-            "confidence": "confident",
-            "partial": false,
-            "asns": [
-              13335
-            ],
-            "date": "2026-07-17",
-            "has_tw": true,
-            "has_taipei": true,
-            "site_count": 77,
-            "location_count": 77,
-            "tw_locations": [
-              {
-                "city": "Taipei",
-                "country": "TW",
-                "id": "TAI"
-              }
-            ]
-          }
+        "laces": {
+          "source": "laces api (direct)",
+          "queried_ip": "172.65.90.14",
+          "prefix": "172.65.90.0/24",
+          "anycast": true,
+          "confidence": "confident",
+          "partial": false,
+          "asns": [
+            13335
+          ],
+          "date": "2026-07-17",
+          "has_tw": true,
+          "has_taipei": true,
+          "site_count": 77,
+          "location_count": 77,
+          "tw_locations": [
+            {
+              "city": "Taipei",
+              "country": "TW",
+              "id": "TAI"
+            }
+          ]
         }
       }
     },
