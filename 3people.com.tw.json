@@ -138,23 +138,34 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-served-by": "cache-lga21930-LGA, cache-sin-wsss1830088-SIN",
-        "rtt": 35.398,
-        "detection_method": "rtt",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "151.101.193.155",
-          "prefix": "151.101.193.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            54113
-          ],
-          "date": "2026-07-17",
-          "has_tw": false,
-          "has_taipei": false,
-          "site_count": 54,
-          "location_count": 54
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "x-served-by"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "foreign/cloud",
+        "previous_cloud_provider": {
+          "x-served-by": "cache-lga21930-LGA, cache-sin-wsss1830088-SIN",
+          "rtt": 35.398,
+          "detection_method": "rtt",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "151.101.193.155",
+            "prefix": "151.101.193.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              54113
+            ],
+            "date": "2026-07-17",
+            "has_tw": false,
+            "has_taipei": false,
+            "site_count": 54,
+            "location_count": 54
+          }
         }
       }
     },
@@ -225,9 +236,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e501b6092f8f1b-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e501b6092f8f1b-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -261,9 +284,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e501b61853a3a0-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e501b61853a3a0-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -333,9 +368,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e501b7eb204aa6-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e501b7eb204aa6-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -369,9 +416,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e501b99dafa339-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e501b99dafa339-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {

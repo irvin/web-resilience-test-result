@@ -29,11 +29,11 @@
   "uniqueDomains": 37,
   "test_results": {
     "domestic": {
-      "cloud": 31,
+      "cloud": 19,
       "direct": 1
     },
     "foreign": {
-      "cloud": 4,
+      "cloud": 16,
       "direct": 1
     }
   },
@@ -83,33 +83,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fce493f3e3d-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.67.209.140",
-          "prefix": "172.67.209.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 55,
-          "location_count": 55,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fce493f3e3d-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.67.209.140",
+            "prefix": "172.67.209.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 55,
+            "location_count": 55,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -142,33 +153,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fd40e72cdf6-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.67.209.140",
-          "prefix": "172.67.209.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 55,
-          "location_count": 55,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fd40e72cdf6-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.67.209.140",
+            "prefix": "172.67.209.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 55,
+            "location_count": 55,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -249,33 +271,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fd7fa5ccdf6-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.21.85.191",
-          "prefix": "104.21.85.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 58,
-          "location_count": 58,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fd7fa5ccdf6-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.21.85.191",
+            "prefix": "104.21.85.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 58,
+            "location_count": 58,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -345,33 +378,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fde8e2a8bce-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.20.24.89",
-          "prefix": "104.20.24.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 66,
-          "location_count": 66,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fde8e2a8bce-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.20.24.89",
+            "prefix": "104.20.24.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 66,
+            "location_count": 66,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -452,9 +496,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e44fe12e65a367-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e44fe12e65a367-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -486,33 +542,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fe52d1240c2-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.66.164.89",
-          "prefix": "172.66.164.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 62,
-          "location_count": 62,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fe52d1240c2-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.66.164.89",
+            "prefix": "172.66.164.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 62,
+            "location_count": 62,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -581,33 +648,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fe88ee9fdeb-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.66.164.89",
-          "prefix": "172.66.164.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 62,
-          "location_count": 62,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fe88ee9fdeb-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.66.164.89",
+            "prefix": "172.66.164.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 62,
+            "location_count": 62,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -624,33 +702,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fe588f48bce-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.66.162.241",
-          "prefix": "172.66.162.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 62,
-          "location_count": 62,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fe588f48bce-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.66.162.241",
+            "prefix": "172.66.162.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 62,
+            "location_count": 62,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -667,33 +756,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fe5fc29289f-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.20.24.89",
-          "prefix": "104.20.24.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 66,
-          "location_count": 66,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fe5fc29289f-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.20.24.89",
+            "prefix": "104.20.24.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 66,
+            "location_count": 66,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -710,33 +810,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fedac4b3daa-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.66.168.139",
-          "prefix": "172.66.168.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 63,
-          "location_count": 63,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fedac4b3daa-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.66.168.139",
+            "prefix": "172.66.168.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 63,
+            "location_count": 63,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -753,33 +864,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "x-served-by": "cache-fra-etou8220118-FRA, cache-sin-wsss1830069-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.17.208.5",
-          "prefix": "104.17.208.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 76,
-          "location_count": 76,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "x-served-by"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "x-served-by": "cache-fra-etou8220118-FRA, cache-sin-wsss1830069-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.17.208.5",
+            "prefix": "104.17.208.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 76,
+            "location_count": 76,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -812,33 +934,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fedab4efd88-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.20.36.228",
-          "prefix": "104.20.36.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 64,
-          "location_count": 64,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fedab4efd88-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.20.36.228",
+            "prefix": "104.20.36.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 64,
+            "location_count": 64,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -855,33 +988,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e44fe93a9a8bce-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.20.24.89",
-          "prefix": "104.20.24.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 66,
-          "location_count": 66,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e44fe93a9a8bce-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.20.24.89",
+            "prefix": "104.20.24.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 66,
+            "location_count": 66,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -900,9 +1044,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e44fed5e156a99-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e44fed5e156a99-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {

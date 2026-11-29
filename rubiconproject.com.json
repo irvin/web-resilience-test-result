@@ -69,9 +69,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e45db19e766b6e-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e45db19e766b6e-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -91,23 +103,35 @@
       "cloud_provider": {
         "cf-ray": "a1e45dbcccc96de9-DFW",
         "x-served-by": "cache-dfw-kdal2120072-DFW, cache-dfw-kdal2120139-DFW, cache-sin-wsat1880050-SIN",
-        "rtt": 71.939,
-        "detection_method": "rtt",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "146.75.45.242",
-          "prefix": "146.75.45.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            54113
-          ],
-          "date": "2026-07-17",
-          "has_tw": false,
-          "has_taipei": false,
-          "site_count": 2,
-          "location_count": 2
+        "detection_method": "header",
+        "pop": "DFW",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "foreign/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e45dbcccc96de9-DFW",
+          "x-served-by": "cache-dfw-kdal2120072-DFW, cache-dfw-kdal2120139-DFW, cache-sin-wsat1880050-SIN",
+          "rtt": 71.939,
+          "detection_method": "rtt",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "146.75.45.242",
+            "prefix": "146.75.45.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              54113
+            ],
+            "date": "2026-07-17",
+            "has_tw": false,
+            "has_taipei": false,
+            "site_count": 2,
+            "location_count": 2
+          }
         }
       }
     },
@@ -142,9 +166,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e45dc27bb68424-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e45dc27bb68424-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -178,9 +214,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e45dc409bb8466-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e45dc409bb8466-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -229,9 +277,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e45dcb79828460-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e45dcb79828460-TPE",
+          "detection_method": "header"
+        }
       }
     }
   ]

@@ -29,11 +29,11 @@
   "uniqueDomains": 11,
   "test_results": {
     "domestic": {
-      "cloud": 11,
+      "cloud": 10,
       "direct": 0
     },
     "foreign": {
-      "cloud": 0,
+      "cloud": 1,
       "direct": 0
     }
   },
@@ -147,33 +147,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e49cb1fbbefd9e-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "172.66.161.212",
-          "prefix": "172.66.161.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 63,
-          "location_count": 63,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e49cb1fbbefd9e-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "172.66.161.212",
+            "prefix": "172.66.161.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 63,
+            "location_count": 63,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },

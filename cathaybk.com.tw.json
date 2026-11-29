@@ -70,23 +70,34 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-served-by": "cache-nrt-rjaa8190033-NRT",
-        "rtt": 66.855,
-        "detection_method": "rtt",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "199.232.115.10",
-          "prefix": "199.232.115.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            54113
-          ],
-          "date": "2026-07-17",
-          "has_tw": false,
-          "has_taipei": false,
-          "site_count": 2,
-          "location_count": 2
+        "detection_method": "header",
+        "pop": "NRT",
+        "is_local": false,
+        "header_source": "x-served-by"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "foreign/cloud",
+        "previous_cloud_provider": {
+          "x-served-by": "cache-nrt-rjaa8190033-NRT",
+          "rtt": 66.855,
+          "detection_method": "rtt",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "199.232.115.10",
+            "prefix": "199.232.115.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              54113
+            ],
+            "date": "2026-07-17",
+            "has_tw": false,
+            "has_taipei": false,
+            "site_count": 2,
+            "location_count": 2
+          }
         }
       }
     },
@@ -252,10 +263,23 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e46e09cf618088-TPE",
         "x-served-by": "t4_p",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e46e09cf618088-TPE",
+          "x-served-by": "t4_p",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -273,10 +297,23 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e46e08fd898422-TPE",
         "x-served-by": "t4_p",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e46e08fd898422-TPE",
+          "x-served-by": "t4_p",
+          "detection_method": "header"
+        }
       }
     },
     {
@@ -343,9 +380,21 @@
       },
       "category": "domestic/cloud",
       "cloud_provider": {
-        "country": "tw",
         "cf-ray": "a1e46e0cbced8f09-TPE",
-        "detection_method": "header"
+        "detection_method": "header",
+        "pop": "TPE",
+        "is_local": true,
+        "header_source": "cf-ray",
+        "country": "tw"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "country": "tw",
+          "cf-ray": "a1e46e0cbced8f09-TPE",
+          "detection_method": "header"
+        }
       }
     },
     {

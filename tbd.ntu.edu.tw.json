@@ -29,11 +29,11 @@
   "uniqueDomains": 15,
   "test_results": {
     "domestic": {
-      "cloud": 11,
+      "cloud": 10,
       "direct": 1
     },
     "foreign": {
-      "cloud": 3,
+      "cloud": 4,
       "direct": 0
     }
   },
@@ -123,20 +123,31 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-amz-cf-pop": "NRT20-P1",
-        "rtt": 37.094,
-        "detection_method": "rtt",
-        "laces": {
-          "source": "laces api (direct)",
-          "queried_ip": "3.164.121.3",
-          "prefix": "3.164.121.0/24",
-          "anycast": false,
-          "confidence": "not_detected",
-          "asns": [],
-          "date": "2026-07-17",
-          "has_tw": false,
-          "has_taipei": false,
-          "site_count": 0,
-          "location_count": 0
+        "detection_method": "header",
+        "pop": "NRT",
+        "is_local": false,
+        "header_source": "x-amz-cf-pop"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "foreign/cloud",
+        "previous_cloud_provider": {
+          "x-amz-cf-pop": "NRT20-P1",
+          "rtt": 37.094,
+          "detection_method": "rtt",
+          "laces": {
+            "source": "laces api (direct)",
+            "queried_ip": "3.164.121.3",
+            "prefix": "3.164.121.0/24",
+            "anycast": false,
+            "confidence": "not_detected",
+            "asns": [],
+            "date": "2026-07-17",
+            "has_tw": false,
+            "has_taipei": false,
+            "site_count": 0,
+            "location_count": 0
+          }
         }
       }
     },
@@ -153,33 +164,44 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "cf-ray": "a1e5a51889d9cde9-SIN",
-        "country": "tw",
-        "detection_method": "laces",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "104.21.44.146",
-          "prefix": "104.21.44.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            13335
-          ],
-          "date": "2026-07-17",
-          "has_tw": true,
-          "has_taipei": true,
-          "site_count": 56,
-          "location_count": 56,
-          "tw_locations": [
-            {
-              "city": "Taipei",
-              "country": "TW",
-              "id": "TAI"
-            }
-          ]
+        "detection_method": "header",
+        "pop": "SIN",
+        "is_local": false,
+        "header_source": "cf-ray"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "domestic/cloud",
+        "previous_cloud_provider": {
+          "cf-ray": "a1e5a51889d9cde9-SIN",
+          "country": "tw",
+          "detection_method": "laces",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "104.21.44.146",
+            "prefix": "104.21.44.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              13335
+            ],
+            "date": "2026-07-17",
+            "has_tw": true,
+            "has_taipei": true,
+            "site_count": 56,
+            "location_count": 56,
+            "tw_locations": [
+              {
+                "city": "Taipei",
+                "country": "TW",
+                "id": "TAI"
+              }
+            ]
+          }
         }
       }
     },
@@ -300,20 +322,31 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-amz-cf-pop": "NRT12-P5",
-        "rtt": 43.485,
-        "detection_method": "rtt",
-        "laces": {
-          "source": "laces api (direct)",
-          "queried_ip": "18.65.168.122",
-          "prefix": "18.65.168.0/24",
-          "anycast": false,
-          "confidence": "not_detected",
-          "asns": [],
-          "date": "2026-07-17",
-          "has_tw": false,
-          "has_taipei": false,
-          "site_count": 0,
-          "location_count": 0
+        "detection_method": "header",
+        "pop": "NRT",
+        "is_local": false,
+        "header_source": "x-amz-cf-pop"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "foreign/cloud",
+        "previous_cloud_provider": {
+          "x-amz-cf-pop": "NRT12-P5",
+          "rtt": 43.485,
+          "detection_method": "rtt",
+          "laces": {
+            "source": "laces api (direct)",
+            "queried_ip": "18.65.168.122",
+            "prefix": "18.65.168.0/24",
+            "anycast": false,
+            "confidence": "not_detected",
+            "asns": [],
+            "date": "2026-07-17",
+            "has_tw": false,
+            "has_taipei": false,
+            "site_count": 0,
+            "location_count": 0
+          }
         }
       }
     },

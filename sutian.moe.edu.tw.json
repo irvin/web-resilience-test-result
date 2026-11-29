@@ -101,23 +101,34 @@
       "category": "foreign/cloud",
       "cloud_provider": {
         "x-served-by": "cache-fra-etou8220022-FRA, cache-nrt-rjtf7700099-NRT",
-        "rtt": 34.902,
-        "detection_method": "rtt",
-        "laces": {
-          "source": "laces api (cached)",
-          "queried_ip": "151.101.1.229",
-          "prefix": "151.101.1.0/24",
-          "anycast": true,
-          "confidence": "confident",
-          "partial": false,
-          "asns": [
-            54113
-          ],
-          "date": "2026-07-17",
-          "has_tw": false,
-          "has_taipei": false,
-          "site_count": 54,
-          "location_count": 54
+        "detection_method": "header",
+        "pop": "NRT",
+        "is_local": false,
+        "header_source": "x-served-by"
+      },
+      "location_correction": {
+        "rule": "response-header-terminal-v1",
+        "previous_category": "foreign/cloud",
+        "previous_cloud_provider": {
+          "x-served-by": "cache-fra-etou8220022-FRA, cache-nrt-rjtf7700099-NRT",
+          "rtt": 34.902,
+          "detection_method": "rtt",
+          "laces": {
+            "source": "laces api (cached)",
+            "queried_ip": "151.101.1.229",
+            "prefix": "151.101.1.0/24",
+            "anycast": true,
+            "confidence": "confident",
+            "partial": false,
+            "asns": [
+              54113
+            ],
+            "date": "2026-07-17",
+            "has_tw": false,
+            "has_taipei": false,
+            "site_count": 54,
+            "location_count": 54
+          }
         }
       }
     }
