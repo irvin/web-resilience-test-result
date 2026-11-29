@@ -29,11 +29,11 @@
   "uniqueDomains": 11,
   "test_results": {
     "domestic": {
-      "cloud": 6,
+      "cloud": 5,
       "direct": 4
     },
     "foreign": {
-      "cloud": 1,
+      "cloud": 2,
       "direct": 0
     }
   },
@@ -87,11 +87,10 @@
         "org": "AS13335 Cloudflare, Inc.",
         "timezone": "America/Los_Angeles"
       },
-      "category": "domestic/cloud",
+      "category": "foreign/cloud",
       "cloud_provider": {
         "x-served-by": "cache-fra-etou8220113-FRA, cache-nrt-rjtf7700098-NRT",
-        "country": "tw",
-        "detection_method": "laces",
+        "detection_method": "header",
         "laces": {
           "source": "laces api (cached)",
           "queried_ip": "104.17.207.5",
@@ -234,7 +233,7 @@
       "cloud_provider": {
         "x-served-by": "cache-iad-kiad7000059-IAD, cache-sin-wsap440063-SIN",
         "rtt": 67.18,
-        "detection_method": "rtt",
+        "detection_method": "header",
         "laces": {
           "source": "laces api (cached)",
           "queried_ip": "199.232.112.157",
